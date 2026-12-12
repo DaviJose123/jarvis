@@ -1,0 +1,1712 @@
+﻿{
+  "AFEGANISTAO": {
+    "capital": "Cabul",
+    "moeda": "Afegani (AFN)",
+    "lingua": "Pastó e Dari",
+    "presidente": "Hibatullah Akhundzada (líder supremo)",
+    "ano": 2026,
+    "partido": "Taliban",
+    "curiosidade": "País sem litoral com montanhas que cobrem 75% do território"
+  },
+  "AFRICA_DO_SUL": {
+    "capital": "Pretória (executiva), Cidade do Cabo (legislativa), Bloemfontein (judiciária)",
+    "moeda": "Rand (ZAR)",
+    "lingua": "11 línguas oficiais (incluem Zulu, Xhosa, Afrikaans, Inglês)",
+    "presidente": "Cyril Ramaphosa",
+    "ano": 2026,
+    "partido": "ANC (Congresso Nacional Africano)",
+    "curiosidade": "Único país no mundo com três capitais oficiais"
+  },
+  "ALBANIA": {
+    "capital": "Tirana",
+    "moeda": "Lek (ALL)",
+    "lingua": "Albanês",
+    "presidente": "Bajram Begaj",
+    "ano": 2026,
+    "partido": "Partido Socialista da Albânia",
+    "curiosidade": "Conhecida como 'Terra das Águias' - a águia de duas cabeças está na bandeira"
+  },
+  "ALEMANHA": {
+    "capital": "Berlim",
+    "moeda": "Euro (EUR)",
+    "lingua": "Alemão",
+    "presidente": "Frank-Walter Steinmeier",
+    "ano": 2026,
+    "partido": "SPD (Partido Social-Democrata)",
+    "curiosidade": "Maior economia da Europa e quarta maior do mundo"
+  },
+  "ANDORRA": {
+    "capital": "Andorra la Vella",
+    "moeda": "Euro (EUR)",
+    "lingua": "Catalão",
+    "presidente": "Joan Enric Vives i Sicília (Co-príncipe) e Emmanuel Macron (Co-príncipe)",
+    "ano": 2026,
+    "partido": "Democratas por Andorra",
+    "curiosidade": "Único país do mundo com dois co-príncipes como chefes de Estado (Bispo de Urgell e Presidente da França)"
+  },
+  "ANGOLA": {
+    "capital": "Luanda",
+    "moeda": "Kwanza (AOA)",
+    "lingua": "Português",
+    "presidente": "João Lourenço",
+    "ano": 2026,
+    "partido": "MPLA (Movimento Popular de Libertação de Angola)",
+    "curiosidade": "Segundo maior produtor de petróleo da África subsaariana"
+  },
+  "ANTIGUA_E_BARBUDA": {
+    "capital": "Saint John's",
+    "moeda": "Dólar do Caribe Oriental (XCD)",
+    "lingua": "Inglês",
+    "presidente": "Rodney Williams (Governador-Geral, representante do Rei)",
+    "ano": 2026,
+    "partido": "Partido Trabalhista de Antigua e Barbuda",
+    "curiosidade": "Conhecida como 'Terra de 365 Praias' - uma para cada dia do ano"
+  },
+  "ARABIA_SAUDITA": {
+    "capital": "Riade",
+    "moeda": "Rial Saudita (SAR)",
+    "lingua": "Árabe",
+    "presidente": "Salman bin Abdulaziz Al Saud (Rei)",
+    "ano": 2026,
+    "partido": "Monarquia absoluta (sem partidos políticos)",
+    "curiosidade": "Lar das duas cidades mais sagradas do Islã: Meca e Medina"
+  },
+  "ARGELIA": {
+    "capital": "Argel",
+    "moeda": "Dinar Argelino (DZD)",
+    "lingua": "Árabe e Tamazight (Berbere)",
+    "presidente": "Abdelmadjid Tebboune",
+    "ano": 2026,
+    "partido": "FLN (Frente de Libertação Nacional)",
+    "curiosidade": "Maior país da África em área territorial"
+  },
+  "ARGENTINA": {
+    "capital": "Buenos Aires",
+    "moeda": "Peso Argentino (ARS)",
+    "lingua": "Espanhol",
+    "presidente": "Javier Milei",
+    "ano": 2026,
+    "partido": "La Libertad Avanza (direita liberal)",
+    "curiosidade": "Oitava maior país do mundo e segundo maior da América do Sul"
+  },
+  "ARMENIA": {
+    "capital": "Erevan",
+    "moeda": "Dram Armênio (AMD)",
+    "lingua": "Armênio",
+    "presidente": "Vahagn Khachaturyan",
+    "ano": 2026,
+    "partido": "Contrato Civil",
+    "curiosidade": "Primeiro país a adotar o Cristianismo como religião oficial (301 d.C.)"
+  },
+  "AUSTRALIA": {
+    "capital": "Camberra",
+    "moeda": "Dólar Australiano (AUD)",
+    "lingua": "Inglês",
+    "presidente": "Anthony Albanese (Primeiro-Ministro), Rei Carlos III (Chefe de Estado representado por Governador-Geral)",
+    "ano": 2026,
+    "partido": "Partido Trabalhista Australiano",
+    "curiosidade": "Maior ilha do mundo e menor continente; 80% dos animais são endêmicos"
+  },
+  "AUSTRIA": {
+    "capital": "Viena",
+    "moeda": "Euro (EUR)",
+    "lingua": "Alemão",
+    "presidente": "Alexander Van der Bellen",
+    "ano": 2026,
+    "partido": "Verdes (independente, ex-Verde)",
+    "curiosidade": "Viena é considerada a cidade com melhor qualidade de vida do mundo há anos consecutivos"
+  },
+  "AZERBAIJAO": {
+    "capital": "Bacu",
+    "moeda": "Manat Azeri (AZN)",
+    "lingua": "Azeri",
+    "presidente": "Ilham Aliyev",
+    "ano": 2026,
+    "partido": "Partido Novo Azerbaijão",
+    "curiosidade": "Conhecida como 'Terra do Fogo' devido às chamas naturais que queimam há milênios"
+  },
+  "BAHAMAS": {
+    "capital": "Nassau",
+    "moeda": "Dólar das Bahamas (BSD) - paridade 1:1 com USD",
+    "lingua": "Inglês",
+    "presidente": "Philip Davis (Primeiro-Ministro), Rei Carlos III (Chefe de Estado)",
+    "ano": 2026,
+    "partido": "Partido Liberal Progressista",
+    "curiosidade": "Arquipélago com mais de 700 ilhas e ilhotas, apenas 30 habitadas"
+  },
+  "BANGLADESH": {
+    "capital": "Daca",
+    "moeda": "Taka (BDT)",
+    "lingua": "Bengali",
+    "presidente": "Mohammed Shahabuddin",
+    "ano": 2026,
+    "partido": "Liga Awami",
+    "curiosidade": "Um dos países mais densamente povoados do mundo (exceto microestados)"
+  },
+  "BARBADOS": {
+    "capital": "Bridgetown",
+    "moeda": "Dólar de Barbados (BBD) - paridade 2:1 com USD",
+    "lingua": "Inglês",
+    "presidente": "Sandra Mason",
+    "ano": 2026,
+    "partido": "Partido Trabalhista de Barbados",
+    "curiosidade": "Tornou-se república em 2021, removendo a Rainha Elizabeth II como chefe de Estado"
+  },
+  "BAREIN": {
+    "capital": "Manama",
+    "moeda": "Dinar do Bahrein (BHD)",
+    "lingua": "Árabe",
+    "presidente": "Hamad bin Isa Al Khalifa (Rei)",
+    "ano": 2026,
+    "partido": "Monarquia constitucional (sem partidos políticos oficiais)",
+    "curiosidade": "Pequeno arquipélago de 33 ilhas no Golfo Pérsico"
+  },
+  "BELGICA": {
+    "capital": "Bruxelas",
+    "moeda": "Euro (EUR)",
+    "lingua": "Holandês, Francês, Alemão",
+    "presidente": "Philippe (Rei), Alexander De Croo (Primeiro-Ministro)",
+    "ano": 2026,
+    "partido": "Open VLD (Liberais Flamengos) - coalizão",
+    "curiosidade": "Sede da UE e OTAN; famosa por chocolates, cervejas e waffles"
+  },
+  "BELIZE": {
+    "capital": "Belmopan",
+    "moeda": "Dólar de Belize (BZD) - paridade 2:1 com USD",
+    "lingua": "Inglês",
+    "presidente": "Johnny Briceño (Primeiro-Ministro), Rei Carlos III (Chefe de Estado)",
+    "ano": 2026,
+    "partido": "Partido Unido do Povo",
+    "curiosidade": "Único país da América Central com inglês como língua oficial; barreira de coral segunda maior do mundo"
+  },
+  "BENIN": {
+    "capital": "Porto-Novo (oficial), Cotonou (sede do governo)",
+    "moeda": "Franco CFA da África Ocidental (XOF)",
+    "lingua": "Francês",
+    "presidente": "Patrice Talon",
+    "ano": 2026,
+    "partido": "Bloco Republicano",
+    "curiosidade": "Berço do Vodun (Vodu), religião oficial reconhecida"
+  },
+  "BIELORRUSSIA": {
+    "capital": "Minsk",
+    "moeda": "Rublo Bielorrusso (BYN)",
+    "lingua": "Bielorrusso e Russo",
+    "presidente": "Alexander Lukashenko",
+    "ano": 2026,
+    "partido": "Independente (pró-governo)",
+    "curiosidade": "Última ditadura da Europa segundo organizações de direitos humanos"
+  },
+  "BOLIVIA": {
+    "capital": "Sucre (constitucional), La Paz (sede do governo)",
+    "moeda": "Boliviano (BOB)",
+    "lingua": "Espanhol, Quíchua, Aimará, Guarani (oficiais)",
+    "presidente": "Luis Arce",
+    "ano": 2026,
+    "partido": "MAS (Movimento ao Socialismo)",
+    "curiosidade": "Tem duas capitais e o lago navegável mais alto do mundo (Titicaca)"
+  },
+  "BOSNIA_E_HERZEGOVINA": {
+    "capital": "Sarajevo",
+    "moeda": "Marco Conversível (BAM)",
+    "lingua": "Bósnio, Sérvio, Croata",
+    "presidente": "Presidência tripartida: Denis Bećirović (bósnio), Željka Cvijanović (sérvia), Željko Komšić (croata)",
+    "ano": 2026,
+    "partido": "SDA (Partido de Ação Democrática) - coalizão complexa",
+    "curiosidade": "Único país com presidência rotativa de três membros representando os três povos constituintes"
+  },
+  "BOTSWANA": {
+    "capital": "Gaborone",
+    "moeda": "Pula (BWP)",
+    "lingua": "Inglês e Setswana",
+    "presidente": "Mokgweetsi Masisi",
+    "ano": 2026,
+    "partido": "Partido Democrático de Botswana",
+    "curiosidade": "Uma das democracias mais estáveis da África; grande produtor de diamantes"
+  },
+  "BRASIL": {
+    "capital": "Brasília",
+    "moeda": "Real (BRL)",
+    "lingua": "Português",
+    "presidente": "Luiz Inácio Lula da Silva",
+    "ano": 2026,
+    "partido": "PT (Partido dos Trabalhadores)",
+    "curiosidade": "Maior país da América do Sul e quinto maior do mundo; única nação das Américas com português como língua oficial"
+  },
+  "BRUNEI": {
+    "capital": "Bandar Seri Begawan",
+    "moeda": "Dólar de Brunei (BND) - paridade 1:1 com Dólar de Singapura",
+    "lingua": "Malaio",
+    "presidente": "Hassanal Bolkiah (Sultão e Primeiro-Ministro)",
+    "ano": 2026,
+    "partido": "Monarquia absoluta (sem partidos políticos)",
+    "curiosidade": "Um dos países mais ricos do mundo per capita graças a petróleo e gás; sultão é um dos monarcas mais ricos"
+  },
+  "BULGARIA": {
+    "capital": "Sófia",
+    "moeda": "Lev (BGN)",
+    "lingua": "Búlgaro",
+    "presidente": "Rumen Radev",
+    "ano": 2026,
+    "partido": "Independente (apoiado por socialistas)",
+    "curiosidade": "País mais antigo da Europa que não mudou de nome (fundado em 681 d.C.)"
+  },
+  "BURKINA_FASO": {
+    "capital": "Uagadugu",
+    "moeda": "Franco CFA da África Ocidental (XOF)",
+    "lingua": "Francês",
+    "presidente": "Ibrahim Traoré (Interino - Chefe de Estado)",
+    "ano": 2026,
+    "partido": "Junta militar / MPSR",
+    "curiosidade": "Nome significa 'Terra dos Homens Íntegros'; antiga Alto Volta"
+  },
+  "BURUNDI": {
+    "capital": "Gitega (política), Bujumbura (econômica)",
+    "moeda": "Franco Burundês (BIF)",
+    "lingua": "Quirundi, Francês, Inglês",
+    "presidente": "Évariste Ndayishimiye",
+    "ano": 2026,
+    "partido": "CNDD-FDD (Conselho Nacional para a Defesa da Democracia)",
+    "curiosidade": "Um dos países mais pobres do mundo; alta densidade populacional rural"
+  },
+  "BUTAO": {
+    "capital": "Timbu",
+    "moeda": "Ngultrum (BTN) - paridade 1:1 com Rúpia Indiana",
+    "lingua": "Dzongkha",
+    "presidente": "Jigme Khesar Namgyel Wangchuck (Rei), Tshering Tobgay (Primeiro-Ministro)",
+    "ano": 2026,
+    "partido": "Partido Popular do Butão (PDP)",
+    "curiosidade": "Único país que mede 'Felicidade Interna Bruta' (FIB) em vez de PIB"
+  },
+  "CABO_VERDE": {
+    "capital": "Praia",
+    "moeda": "Escudo Cabo-Verdiano (CVE)",
+    "lingua": "Português e Crioulo Cabo-Verdiano",
+    "presidente": "José Maria Neves",
+    "ano": 2026,
+    "partido": "PAICV (Partido Africano da Independência de Cabo Verde)",
+    "curiosidade": "Arquipélago de 10 ilhas vulcânicas no Atlântico; mais cabo-verdianos vivem no exterior que no país"
+  },
+  "CAMAROES": {
+    "capital": "Iaundé",
+    "moeda": "Franco CFA da África Central (XAF)",
+    "lingua": "Francês e Inglês",
+    "presidente": "Paul Biya",
+    "ano": 2026,
+    "partido": "RDPC (Reagrupamento Democrático do Povo Camaronês)",
+    "curiosidade": "Conhecida como 'África em miniatura' por ter todos os climas e ecossistemas do continente"
+  },
+  "CAMBOJA": {
+    "capital": "Phnom Penh",
+    "moeda": "Riel (KHR) - USD amplamente aceito",
+    "lingua": "Khmer",
+    "presidente": "Norodom Sihamoni (Rei), Hun Manet (Primeiro-Ministro)",
+    "ano": 2026,
+    "partido": "CPP (Partido Popular do Camboja)",
+    "curiosidade": "Lar de Angkor Wat, o maior monumento religioso do mundo"
+  },
+  "CANADA": {
+    "capital": "Ottawa",
+    "moeda": "Dólar Canadense (CAD)",
+    "lingua": "Inglês e Francês",
+    "presidente": "Justin Trudeau (Primeiro-Ministro), Rei Carlos III (Chefe de Estado)",
+    "ano": 2026,
+    "partido": "Partido Liberal do Canadá",
+    "curiosidade": "Segundo maior país do mundo em área; tem a maior costa litorânea do mundo (202.080 km)"
+  },
+  "CATAR": {
+    "capital": "Doha",
+    "moeda": "Rial do Catar (QAR)",
+    "lingua": "Árabe",
+    "presidente": "Tamim bin Hamad Al Thani (Emir)",
+    "ano": 2026,
+    "partido": "Monarquia absoluta (sem partidos políticos)",
+    "curiosidade": "Maior exportador mundial de GNL (gás natural liquefeito); PIB per capita entre os mais altos do mundo"
+  },
+  "CAZAQUISTAO": {
+    "capital": "Astana (renomeada Nursultan em 2019, voltou a Astana em 2022)",
+    "moeda": "Tenge (KZT)",
+    "lingua": "Cazaque e Russo",
+    "presidente": "Kassym-Jomart Tokayev",
+    "ano": 2026,
+    "partido": "Amanat",
+    "curiosidade": "Nono maior país do mundo e maior país sem litoral do mundo"
+  },
+  "CHADE": {
+    "capital": "Jamena",
+    "moeda": "Franco CFA da África Central (XAF)",
+    "lingua": "Francês e Árabe",
+    "presidente": "Mahamat Déby (Presidente de Transição)",
+    "ano": 2026,
+    "partido": "Conselho Militar de Transição",
+    "curiosidade": "Lago Chade encolheu 90% desde os anos 1960 devido a mudanças climáticas"
+  },
+  "CHILE": {
+    "capital": "Santiago",
+    "moeda": "Peso Chileno (CLP)",
+    "lingua": "Espanhol",
+    "presidente": "Gabriel Boric",
+    "ano": 2026,
+    "partido": "Convergência Social (Frente Ampla - esquerda)",
+    "curiosidade": "País mais longo do mundo no sentido norte-sul (4.300 km); formato único de 'fita'"
+  },
+  "CHINA": {
+    "capital": "Pequim",
+    "moeda": "Yuan / Renminbi (CNY)",
+    "lingua": "Mandarim (Putonghua)",
+    "presidente": "Xi Jinping",
+    "ano": 2026,
+    "partido": "PCC (Partido Comunista Chinês)",
+    "curiosidade": "País mais populoso do mundo (1,4 bilhões); civilização contínua mais antiga do mundo"
+  },
+  "CHIPRE": {
+    "capital": "Nicósia",
+    "moeda": "Euro (EUR)",
+    "lingua": "Grego e Turco",
+    "presidente": "Nikos Christodoulides",
+    "ano": 2026,
+    "partido": "Independente (centro-direita)",
+    "curiosidade": "Última capital dividida do mundo (Nicósia); terceiro maior ilha do Mediterrâneo"
+  },
+  "COLMBIA": {
+    "capital": "Bogotá",
+    "moeda": "Peso Colombiano (COP)",
+    "lingua": "Espanhol",
+    "presidente": "Gustavo Petro",
+    "ano": 2026,
+    "partido": "Pacto Histórico (esquerda)",
+    "curiosidade": "Segundo país mais biodiverso do mundo; único país da América do Sul com costa no Pacífico e Atlântico"
+  },
+  "COMORES": {
+    "capital": "Moroni",
+    "moeda": "Franco Comoriano (KMF)",
+    "lingua": "Comoriano (Shikomori), Árabe, Francês",
+    "presidente": "Azali Assoumani",
+    "ano": 2026,
+    "partido": "CRC (Convenção para a Renovação das Comores)",
+    "curiosidade": "Arquipélago vulcânico no Oceano Índico; famoso pela produção de baunilha e ylang-ylang"
+  },
+  "CONGO": {
+    "capital": "Brazzaville",
+    "moeda": "Franco CFA da África Central (XAF)",
+    "lingua": "Francês, Lingala, Kituba",
+    "presidente": "Denis Sassou Nguesso",
+    "ano": 2026,
+    "partido": "PCT (Partido Congolês do Trabalho)",
+    "curiosidade": "Não confundir com RDC (Congo-Kinshasa); capital fica do outro lado do Rio Congo de Kinshasa"
+  },
+  "CONGO_RDC": {
+    "capital": "Kinshasa",
+    "moeda": "Franco Congolês (CDF)",
+    "lingua": "Francês, Lingala, Quicongo, Suaili, Tshiluba",
+    "presidente": "Félix Tshisekedi",
+    "ano": 2026,
+    "partido": "UDPS (União para a Democracia e o Progresso Social)",
+    "curiosidade": "Segundo maior país da África; rico em recursos (cobalto, cobre, diamantes) mas população muito pobre"
+  },
+  "COREIA_DO_NORTE": {
+    "capital": "Pyongyang",
+    "moeda": "Won Norte-Coreano (KPW)",
+    "lingua": "Coreano",
+    "presidente": "Kim Jong-un (Secretário-Geral do PTC, Presidente da Comissão de Assuntos Estatais)",
+    "ano": 2026,
+    "partido": "PTC (Partido dos Trabalhadores da Coreia)",
+    "curiosidade": "Um dos países mais isolados do mundo; calendário próprio (ano 113 em 2024, base ano de nascimento de Kim Il-sung)"
+  },
+  "COREIA_DO_SUL": {
+    "capital": "Seul",
+    "moeda": "Won Sul-Coreano (KRW)",
+    "lingua": "Coreano",
+    "presidente": "Yoon Suk Yeol",
+    "ano": 2026,
+    "partido": "Partido do Poder Popular (direita conservadora)",
+    "curiosidade": "Líder mundial em tecnologia, internet mais rápida; fenômeno cultural global (K-pop, K-dramas)"
+  },
+  "COSTA_DO_MARFIM": {
+    "capital": "Iamussucro (política), Abidjan (econômica)",
+    "moeda": "Franco CFA da África Ocidental (XOF)",
+    "lingua": "Francês",
+    "presidente": "Alassane Ouattara",
+    "ano": 2026,
+    "partido": "RDR (Reagrupamento dos Republicanos)",
+    "curiosidade": "Maior produtor mundial de cacau; 'Celeiro da África Ocidental'"
+  },
+  "COSTA_RICA": {
+    "capital": "San José",
+    "moeda": "Colom (CRC)",
+    "lingua": "Espanhol",
+    "presidente": "Rodrigo Chaves Robles",
+    "ano": 2026,
+    "partido": "Partido Progresso Social Democrático",
+    "curiosidade": "Sem exército desde 1948; 99% energia renovável; 'Suíça da América Central'"
+  },
+  "CROACIA": {
+    "capital": "Zagrebe",
+    "moeda": "Euro (EUR) - adotado em 2023",
+    "lingua": "Croata",
+    "presidente": "Zoran Milanović",
+    "ano": 2026,
+    "partido": "SDP (Partido Social-Democrata) - independente",
+    "curiosidade": "Mais de 1.200 ilhas no Adriático; cenário de Game of Thrones (Dubrovnik = Porto Real)"
+  },
+  "CUBA": {
+    "capital": "Havana",
+    "moeda": "Peso Cubano (CUP) - unificado em 2021",
+    "lingua": "Espanhol",
+    "presidente": "Miguel Díaz-Canel",
+    "ano": 2026,
+    "partido": "PCC (Partido Comunista de Cuba)",
+    "curiosidade": "Maior ilha do Caribe; sistema de saúde e educação públicos universais elogiados mundialmente"
+  },
+  "DINAMARCA": {
+    "capital": "Copenhague",
+    "moeda": "Coroa Dinamarquesa (DKK)",
+    "lingua": "Dinamarquês",
+    "presidente": "Frederico X (Rei), Mette Frederiksen (Primeira-Ministra)",
+    "ano": 2026,
+    "partido": "Social-democratas",
+    "curiosidade": "Monarquia mais antiga do mundo (século X); consistentemente no topo do índice de felicidade mundial"
+  },
+  "DJIBUTI": {
+    "capital": "Djibuti",
+    "moeda": "Franco Djibutiano (DJF)",
+    "lingua": "Francês e Árabe",
+    "presidente": "Ismaïl Omar Guelleh",
+    "ano": 2026,
+    "partido": "RPP (Reagrupamento Popular para o Progresso)",
+    "curiosidade": "Localização estratégica no estreito de Bab-el-Mandeb; base militar de vários países (EUA, China, França, Japão)"
+  },
+  "DOMINICA": {
+    "capital": "Roseau",
+    "moeda": "Dólar do Caribe Oriental (XCD)",
+    "lingua": "Inglês",
+    "presidente": "Sylvanie Burton",
+    "ano": 2026,
+    "partido": "Partido Trabalhista de Dominica",
+    "curiosidade": "Conhecida como 'Ilha Natureza do Caribe'; vulcões, fontes termais, segunda maior lagoa fervente do mundo"
+  },
+  "EGITO": {
+    "capital": "Cairo",
+    "moeda": "Libra Egípcia (EGP)",
+    "lingua": "Árabe",
+    "presidente": "Abdel Fattah el-Sisi",
+    "ano": 2026,
+    "partido": "Partido Futuro da Nação (apoiador do governo)",
+    "curiosidade": "Civilização milenar; Pirâmides de Gizé (única maravilha antiga restante); Rio Nilo cruza o país"
+  },
+  "EL_SALVADOR": {
+    "capital": "San Salvador",
+    "moeda": "Dólar Americano (USD) - dólarizado desde 2001; Bitcoin moeda legal desde 2021",
+    "lingua": "Espanhol",
+    "presidente": "Nayib Bukele",
+    "ano": 2026,
+    "partido": "Nuevas Ideas (Nova Ideias - centro-direita/populista)",
+    "curiosidade": "Primeiro país a adotar Bitcoin como moeda de curso legal; menor país da América Central"
+  },
+  "EMIRADOS_ARABES_UNIDOS": {
+    "capital": "Abu Dhabi",
+    "moeda": "Dirham dos Emirados (AED)",
+    "lingua": "Árabe",
+    "presidente": "Mohammed bin Zayed Al Nahyan",
+    "ano": 2026,
+    "partido": "Monarquia federal (sem partidos políticos)",
+    "curiosidade": "Federação de 7 emirados; Dubai é hub global; Burj Khalifa (edifício mais alto do mundo)"
+  },
+  "EQUADOR": {
+    "capital": "Quito",
+    "moeda": "Dólar Americano (USD) - dólarizado desde 2000",
+    "lingua": "Espanhol, Quíchua, Shuar",
+    "presidente": "Daniel Noboa",
+    "ano": 2026,
+    "partido": "Ação Democrática Nacional (centro-direita)",
+    "curiosidade": "Nome vem da linha do Equador; Quito é capital mais alta do mundo (2.850m); Galápagos pertence ao país"
+  },
+  "ERITREIA": {
+    "capital": "Asmara",
+    "moeda": "Nakfa (ERN)",
+    "lingua": "Tigrínia, Árabe, Inglês (sem língua oficial constitucional)",
+    "presidente": "Isaias Afwerki",
+    "ano": 2026,
+    "partido": "PFDJ (Frente Popular para Democracia e Justiça)",
+    "curiosidade": "Asmara é Patrimônio Mundial UNESCO (arquitetura modernista italiana); 'Coreia do Norte da África'"
+  },
+  "ESLOVAQUIA": {
+    "capital": "Bratislava",
+    "moeda": "Euro (EUR)",
+    "lingua": "Eslovaco",
+    "presidente": "Peter Pellegrini",
+    "ano": 2026,
+    "partido": "Hlas-SD (Voz - Social-Democracia)",
+    "curiosidade": "Bratislava faz fronteira com Áustria e Hungria; única capital do mundo que faz fronteira com dois países"
+  },
+  "ESLOVENIA": {
+    "capital": "Liubliana",
+    "moeda": "Euro (EUR)",
+    "lingua": "Esloveno",
+    "presidente": "Nataša Pirc Musar",
+    "ano": 2026,
+    "partido": "Independente (centro-direita)",
+    "curiosidade": "Uma das ex-repúblicas iugoslavas mais ricas; 60% do território coberto por florestas"
+  },
+  "ESPANHA": {
+    "capital": "Madri",
+    "moeda": "Euro (EUR)",
+    "lingua": "Espanhol (Castelhano), Catalão, Galego, Basco (co-oficiais)",
+    "presidente": "Pedro Sánchez",
+    "ano": 2026,
+    "partido": "PSOE (Partido Socialista Operário Espanhol)",
+    "curiosidade": "Segundo maior país da UE; terceira maior número de Patrimônios Mundiais UNESCO; império global histórico"
+  },
+  "ESTADOS_UNIDOS": {
+    "capital": "Washington D.C.",
+    "moeda": "Dólar Americano (USD)",
+    "lingua": "Inglês (de facto), sem língua oficial federal",
+    "presidente": "Donald Trump",
+    "ano": 2026,
+    "partido": "Partido Republicano",
+    "curiosidade": "Terceiro país mais populoso e terceiro/quarto em área; maior economia do mundo; moeda de reserva global"
+  },
+  "ESTONIA": {
+    "capital": "Tallinn",
+    "moeda": "Euro (EUR)",
+    "lingua": "Estoniano",
+    "presidente": "Alar Karis",
+    "ano": 2026,
+    "partido": "Independente",
+    "curiosidade": "País mais digital do mundo (e-Estonia); voto online, residência digital; Skype nasceu aqui"
+  },
+  "ESWATINI": {
+    "capital": "Mbabane (administrativa), Lobamba (legislativa/real)",
+    "moeda": "Lilangeni (SZL) - paridade 1:1 com Rand Sul-Africano",
+    "lingua": "Inglês e Suazi",
+    "presidente": "Mswati III (Rei)",
+    "ano": 2026,
+    "partido": "Monarquia absoluta (sem partidos políticos - banidos)",
+    "curiosidade": "Antiga Suazilândia; última monarquia absoluta da África; rei tem múltiplas esposas"
+  },
+  "ETIOPIA": {
+    "capital": "Adis Abeba",
+    "moeda": "Birr Etíope (ETB)",
+    "lingua": "Amárico (oficial federal), Oromo, Tigrínia, Somáli, Afar",
+    "presidente": "Taye Atske Selassie",
+    "ano": 2026,
+    "partido": "Partido da Prosperidade (coalizão)",
+    "curiosidade": "Único país africano nunca colonizado (exceto ocupação italiana breve); calendário próprio (7-8 anos atrasado); berço da humanidade (Lucy)"
+  },
+  "FIJI": {
+    "capital": "Suva",
+    "moeda": "Dólar de Fiji (FJD)",
+    "lingua": "Inglês, Fijiano, Hindi Fiji",
+    "presidente": "Wiliame Katonivere",
+    "ano": 2026,
+    "partido": "Aliança Popular",
+    "curiosidade": "Arquipélago de 330 ilhas no Pacífico Sul; primeira a ver o nascer do sol (linha de data)"
+  },
+  "FILIPINAS": {
+    "capital": "Manila",
+    "moeda": "Peso Filipino (PHP)",
+    "lingua": "Filipino (Tagalog) e Inglês",
+    "presidente": "Ferdinand Marcos Jr.",
+    "ano": 2026,
+    "partido": "Partido Federal das Filipinas (PFP)",
+    "curiosidade": "Arquipélago de 7.641 ilhas; único país católico majoritário da Ásia; maior diáspora de enfermeiros/marinheiros"
+  },
+  "FINLANDIA": {
+    "capital": "Helsinque",
+    "moeda": "Euro (EUR)",
+    "lingua": "Finlandês e Sueco",
+    "presidente": "Alexander Stubb",
+    "ano": 2026,
+    "partido": "Partido de Coalizão Nacional (centro-direita)",
+    "curiosidade": "País mais feliz do mundo (ranking ONU) por 7 anos consecutivos; terra dos mil lagos (188.000); sauna cultura"
+  },
+  "FRANCA": {
+    "capital": "Paris",
+    "moeda": "Euro (EUR)",
+    "lingua": "Francês",
+    "presidente": "Emmanuel Macron",
+    "ano": 2026,
+    "partido": "Renaissance (centro liberal)",
+    "curiosidade": "País mais visitado do mundo (90M turistas/ano); maior país da UE; berço dos direitos humanos modernos"
+  },
+  "GABAO": {
+    "capital": "Libreville",
+    "moeda": "Franco CFA da África Central (XAF)",
+    "lingua": "Francês",
+    "presidente": "Brice Oligui Nguema (Presidente de Transição)",
+    "ano": 2026,
+    "partido": "Comitê para a Transição e Restauração das Instituições",
+    "curiosidade": "85% coberto por floresta tropical; rico em petróleo; 'Pulmão da África'"
+  },
+  "GAMBIA": {
+    "capital": "Banjul",
+    "moeda": "Dalasi (GMD)",
+    "lingua": "Inglês",
+    "presidente": "Adama Barrow",
+    "ano": 2026,
+    "partido": "NPP (Partido Popular Nacional)",
+    "curiosidade": "Menor país da África continental; envolve o Rio Gâmbia; 'Sorriso da África'"
+  },
+  "GANA": {
+    "capital": "Acra",
+    "moeda": "Cedi (GHS)",
+    "lingua": "Inglês",
+    "presidente": "John Dramani Mahama",
+    "ano": 2026,
+    "partido": "NDC (Congresso Democrático Nacional)",
+    "curiosidade": "Primeiro país africano subsaariano a independência (1957); 'Estrela Negra da África'; ouro, cacau, petróleo"
+  },
+  "GEORGIA": {
+    "capital": "Tbilisi",
+    "moeda": "Lari (GEL)",
+    "lingua": "Georgiano",
+    "presidente": "Mikheil Kavelashvili",
+    "ano": 2026,
+    "partido": "Sonho Georgiano",
+    "curiosidade": "Berço do vinho (8.000 anos); escrita única (Mkhedruli); 'Varanda da Europa' no Cáucaso"
+  },
+  "GRANADA": {
+    "capital": "São Jorge",
+    "moeda": "Dólar do Caribe Oriental (XCD)",
+    "lingua": "Inglês",
+    "presidente": "Cécile La Grenade (Governadora-Geral), Dickon Mitchell (Primeiro-Ministro)",
+    "ano": 2026,
+    "partido": "Congresso Nacional Democrático",
+    "curiosidade": "Conhecida como 'Ilha das Especiarias' (noz-moscada, cravo, canela); invasão dos EUA em 1983"
+  },
+  "GRECIA": {
+    "capital": "Atenas",
+    "moeda": "Euro (EUR)",
+    "lingua": "Grego",
+    "presidente": "Katerina Sakellaropoulou",
+    "ano": 2026,
+    "partido": "Nova Democracia (centro-direita)",
+    "curiosidade": "Berço da democracia, filosofia, Jogos Olímpicos; 6.000 ilhas (227 habitadas); 18 Patrimônios UNESCO"
+  },
+  "GUATEMALA": {
+    "capital": "Cidade da Guatemala",
+    "moeda": "Quetzal (GTQ)",
+    "lingua": "Espanhol",
+    "presidente": "Bernardo Arévalo",
+    "ano": 2026,
+    "partido": "Movimento Semente (centro-esquerda)",
+    "curiosidade": "Coração da civilização Maia; Tikal e outras ruínas; vulcões ativos; café famoso mundialmente"
+  },
+  "GUINE": {
+    "capital": "Conacri",
+    "moeda": "Franco Guineano (GNF)",
+    "lingua": "Francês",
+    "presidente": "Mamady Doumbouya (Presidente de Transição)",
+    "ano": 2026,
+    "partido": "Comitê Nacional de Reagrupamento e Desenvolvimento",
+    "curiosidade": "Castelo de água da África Ocidental (nascentes de Níger, Gâmbia, Senegal); maior reserva de bauxita do mundo"
+  },
+  "GUINE_BISSAU": {
+    "capital": "Bissau",
+    "moeda": "Franco CFA da África Ocidental (XOF)",
+    "lingua": "Português (oficial), Crioulo (falado)",
+    "presidente": "Umaro Sissoco Embaló",
+    "ano": 2026,
+    "partido": "Madem G15 (Movimento para Alternância Democrática)",
+    "curiosidade": "Um dos menores países da África; arquipélago dos Bijagós (Patrimônio UNESCO); instabilidade política crônica"
+  },
+  "GUINE_EQUATORIAL": {
+    "capital": "Malabo (ilha de Bioko), Oyala (em construção no continente)",
+    "moeda": "Franco CFA da África Central (XAF)",
+    "lingua": "Espanhol, Francês, Português",
+    "presidente": "Teodoro Obiang Nguema Mbasogo",
+    "ano": 2026,
+    "partido": "PDGE (Partido Democrático da Guiné Equatorial)",
+    "curiosidade": "Único país africano com espanhol como língua oficial; ditadura longa; rico em petróleo mas desigual"
+  },
+  "GUYANA": {
+    "capital": "Georgetown",
+    "moeda": "Dólar Guianense (GYD)",
+    "lingua": "Inglês",
+    "presidente": "Irfaan Ali",
+    "ano": 2026,
+    "partido": "PPP/C (Partido Progressista Popular/Cívico)",
+    "curiosidade": "Único país sul-americano de língua inglesa; descoberta massiva de petróleo offshore (transformando economia)"
+  },
+  "HAITI": {
+    "capital": "Porto Príncipe",
+    "moeda": "Gourde (HTG)",
+    "lingua": "Francês e Crioulo Haitiano",
+    "presidente": "Conselho Presidencial de Transição (2024-)",
+    "ano": 2026,
+    "partido": "Transição / vácuo político",
+    "curiosidade": "Primeira república negra do mundo (1804); primeira revolução de escravos bem-sucedida; país mais pobre das Américas"
+  },
+  "HONDURAS": {
+    "capital": "Tegucigalpa",
+    "moeda": "Lempira (HNL)",
+    "lingua": "Espanhol",
+    "presidente": "Xiomara Castro",
+    "ano": 2026,
+    "partido": "LIBRE (Liberdade e Refundação - esquerda)",
+    "curiosidade": "Banana Republic termo originou-se aqui; ruínas maias de Copán; dois oceanos"
+  },
+  "HUNGRIA": {
+    "capital": "Budapeste",
+    "moeda": "Florim Húngaro (HUF)",
+    "lingua": "Húngaro",
+    "presidente": "Tamás Sulyok",
+    "ano": 2026,
+    "partido": "Fidesz (União Cívica Húngara - direita nacionalista)",
+    "curiosidade": "Língua única (não indo-europeia); banhos termais; Budapeste = Buda + Peste (Rio Danúbio)"
+  },
+  "IEMEN": {
+    "capital": "Saná (de jure), Áden (temporária)",
+    "moeda": "Rial Iemenita (YER)",
+    "lingua": "Árabe",
+    "presidente": "Rashad al-Alimi (Conselho de Liderança Presidencial)",
+    "ano": 2026,
+    "partido": "Governo de unidade / conflito civil",
+    "curiosidade": "Antiga 'Arábia Feliz'; berço do café (Mocha); guerra civil desde 2014; crise humanitária severa"
+  },
+  "IRAQUE": {
+    "capital": "Bagdá",
+    "moeda": "Dinar Iraquiano (IQD)",
+    "lingua": "Árabe e Curdo",
+    "presidente": "Abdul Latif Rashid",
+    "ano": 2026,
+    "partido": "Partido da União Patriótica do Curdistão (coalizão xiita)",
+    "curiosidade": "Mesopotâmia - 'Berço da Civilização'; escrita cuneiforme, roda, lei (Código de Hamurabi)"
+  },
+  "IRA": {
+    "capital": "Teerã",
+    "moeda": "Rial Iraniano (IRR)",
+    "lingua": "Persa (Farsi)",
+    "presidente": "Masoud Pezeshkian",
+    "ano": 2026,
+    "partido": "Reformistas / Moderados",
+    "curiosidade": "Antiga Pérsia; império aquemênida; revolução islâmica 1979; programa nuclear controverso; poesia milenar (Hafez, Rumi, Saadi)"
+  },
+  "IRLANDA": {
+    "capital": "Dublin",
+    "moeda": "Euro (EUR)",
+    "lingua": "Irlandês (Gaelico) e Inglês",
+    "presidente": "Michael D. Higgins",
+    "ano": 2026,
+    "partido": "Independente (anteriormente Partido Trabalhista)",
+    "curiosidade": "Ilha Esmeralda; mais irlandeses no exterior que na ilha; St. Patrick; hub tech europeu (Google, Meta, Apple)"
+  },
+  "ISLANDIA": {
+    "capital": "Reiquiavique",
+    "moeda": "Coroa Islandesa (ISK)",
+    "lingua": "Islandês",
+    "presidente": "Halla Tómasdóttir",
+    "ano": 2026,
+    "partido": "Independente",
+    "curiosidade": "Terra de gelo e fogo (vulcões, geleiras); energia 100% renovável; sem exército; Parlamento mais antigo (Althing, 930)"
+  },
+  "ISRAEL": {
+    "capital": "Jerusalém (reivindicada, não reconhecida internacionalmente), Tel Aviv (embaixadas)",
+    "moeda": "Novo Shekel (ILS)",
+    "lingua": "Hebraico e Árabe",
+    "presidente": "Isaac Herzog",
+    "ano": 2026,
+    "partido": "Unidade Nacional (centro) - coalizão complexa",
+    "curiosidade": "Único país judeu do mundo; 'Startup Nation'; reviveu língua morta (hebraico); conflitos regionais contínuos"
+  },
+  "ITALIA": {
+    "capital": "Roma",
+    "moeda": "Euro (EUR)",
+    "lingua": "Italiano",
+    "presidente": "Sergio Mattarella",
+    "ano": 2026,
+    "partido": "Independente (ex-DC, centro)",
+    "curiosidade": "Berço do Império Romano e Renascimento; mais Patrimônios UNESCO (59); formato de bota; Vaticano enclave"
+  },
+  "JAMAICA": {
+    "capital": "Kingston",
+    "moeda": "Dólar Jamaicano (JMD)",
+    "lingua": "Inglês e Patwa (Crioulo Jamaicano)",
+    "presidente": "Patrick Allen (Governador-Geral), Andrew Holness (Primeiro-Ministro)",
+    "ano": 2026,
+    "partido": "JLP (Partido Trabalhista da Jamaica - centro-direita)",
+    "curiosidade": "Berço do Reggae (Bob Marley), Rastafari; velocistas dominantes (Bolt); Blue Mountain Coffee"
+  },
+  "JAPAO": {
+    "capital": "Tóquio",
+    "moeda": "Iene (JPY)",
+    "lingua": "Japonês",
+    "presidente": "Shigeru Ishiba (Primeiro-Ministro), Naruhito (Imperador)",
+    "ano": 2026,
+    "partido": "PLD (Partido Liberal Democrata - centro-direita)",
+    "curiosidade": "Terceira maior economia; população mais envelhecida; tecnologia + tradição; anime/mangá cultura global; expectativa de vida #1"
+  },
+  "JORDANIA": {
+    "capital": "Amã",
+    "moeda": "Dinar Jordaniano (JOD)",
+    "lingua": "Árabe",
+    "presidente": "Abdullah II (Rei), Bisher Khasawneh (Primeiro-Ministro)",
+    "ano": 2026,
+    "partido": "Monarquia constitucional (partidos existem mas rei tem poder real)",
+    "curiosidade": "Petra (Maravilha Moderna); Mar Morto (ponto mais baixo Terra); refúgio de milhões de refugiados palestinos/sírios"
+  },
+  "KIRIBATI": {
+    "capital": "Tarawa do Sul",
+    "moeda": "Dólar Australiano (AUD) e Dólar Kiribatiano",
+    "lingua": "Gilbertês e Inglês",
+    "presidente": "Taneti Maamau",
+    "ano": 2026,
+    "partido": "Pilar do Povo (Tobwaan Kiribati Party)",
+    "curiosidade": "Único país em todos os 4 hemisférios; linha de data passa por ele; primeiro a ver ano novo; ameaçado por mar"
+  },
+  "KOSOVO": {
+    "capital": "Pristina",
+    "moeda": "Euro (EUR) - uso unilateral",
+    "lingua": "Albanês e Sérvio",
+    "presidente": "Vjosa Osmani",
+    "ano": 2026,
+    "partido": "Vetëvendosje (Autodeterminação - esquerda/nacionalista)",
+    "curiosidade": "Declarou independência da Sérvia em 2008; reconhecido por ~100 países; população majoritariamente albanesa"
+  },
+  "KUWAIT": {
+    "capital": "Cidade do Kuwait",
+    "moeda": "Dinar Kuwaitiano (KWD) - moeda mais valorizada do mundo",
+    "lingua": "Árabe",
+    "presidente": "Mishal Al-Ahmad Al-Jaber Al-Sabah (Emir)",
+    "ano": 2026,
+    "partido": "Monarquia constitucional (sem partidos formais, blocos parlamentares)",
+    "curiosidade": "6º maior reserva de petróleo; dinar = ~3,3 USD; invasão iraquiana 1990 (Guerra do Golfo)"
+  },
+  "LAOS": {
+    "capital": "Vientiane",
+    "moeda": "Kip (LAK)",
+    "lingua": "Lao",
+    "presidente": "Thongloun Sisoulith",
+    "ano": 2026,
+    "partido": "PRLP (Partido Revolucionário Popular do Laos - comunista)",
+    "curiosidade": "Único país do Sudeste Asiático sem litoral; 'Um milhão de elefantes'; mais bombas lançadas per capita da história (Guerra do Vietnã)"
+  },
+  "LESO TO": {
+    "capital": "Maseru",
+    "moeda": "Loti (LSL) - paridade 1:1 com Rand Sul-Africano",
+    "lingua": "Inglês e Sesoto",
+    "presidente": "Sam Matekane (Primeiro-Ministro), Letsie III (Rei)",
+    "ano": 2026,
+    "partido": "Revolução para Prosperidade (RFP)",
+    "curiosidade": "Reino enclave dentro da África do Sul; 'Reino no Céu' (todo território >1.400m); água exportada para RSA"
+  },
+  "LETONIA": {
+    "capital": "Riga",
+    "moeda": "Euro (EUR)",
+    "lingua": "Letão",
+    "presidente": "Edgars Rinkēvičs",
+    "ano": 2026,
+    "partido": "Unidade (centro-direita)",
+    "curiosidade": "Riga = Art Nouveau capital; canto coral massivo (Patrimônio UNESCO); recuperou independência 1991"
+  },
+  "LIBANO": {
+    "capital": "Beirute",
+    "moeda": "Libra Libanesa (LBP) - colapso cambial severo",
+    "lingua": "Árabe",
+    "presidente": "Joseph Aoun (eleito 2025 após vácuo de 2 anos)",
+    "ano": 2026,
+    "partido": "Exército / Independente (sistema confessional complexo)",
+    "curiosidade": "Suíça do Oriente Médio (antes da guerra civil 1975-90); cedros milenares; diáspora enorme; explosão porto 2020"
+  },
+  "LIBERIA": {
+    "capital": "Monróvia",
+    "moeda": "Dólar Liberiano (LRD)",
+    "lingua": "Inglês",
+    "presidente": "Joseph Boakai",
+    "ano": 2026,
+    "partido": "UP (Partido da Unidade)",
+    "curiosidade": "Fundada por escravos libertos dos EUA (1822); capital = nome de James Monroe; bandeira似 USA; primeira república africana"
+  },
+  "LIBIA": {
+    "capital": "Trípoli",
+    "moeda": "Dinar Líbio (LYD)",
+    "lingua": "Árabe",
+    "presidente": "Mohamed al-Menfi (Chefe do Conselho Presidencial), Abdul Hamid Dbeibeh (Primeiro-Ministro GNU)",
+    "ano": 2026,
+    "partido": "Governo de Unidade Nacional / facções rivais",
+    "curiosidade": "Maiores reservas de petróleo da África; Khadafi governou 42 anos (1969-2011); deserto do Saara cobre 90%"
+  },
+  "LIECHTENSTEIN": {
+    "capital": "Vaduz",
+    "moeda": "Franco Suíço (CHF)",
+    "lingua": "Alemão",
+    "presidente": "Hans-Adam II (Príncipe), Daniel Risch (Chefe de Governo)",
+    "ano": 2026,
+    "partido": "FBP (Partido Progressista dos Cidadãos) - coalizão",
+    "curiosidade": "Último remanescente do Sacro Império Romano; 6º menor país; mais empresas registradas que habitantes; sem exército desde 1868"
+  },
+  "LITUANIA": {
+    "capital": "Vilnius",
+    "moeda": "Euro (EUR)",
+    "lingua": "Lituano",
+    "presidente": "Gitanas Nausėda",
+    "ano": 2026,
+    "partido": "Independente (centro-direita)",
+    "curiosidade": "Último país pagão da Europa (cristianizado 1387); língua indo-europeia mais arcaica viva; Hill of Crosses"
+  },
+  "LUXEMBURGO": {
+    "capital": "Luxemburgo",
+    "moeda": "Euro (EUR)",
+    "lingua": "Luxemburguês, Francês, Alemão",
+    "presidente": "Henri (Grão-Duque), Luc Frieden (Primeiro-Ministro)",
+    "ano": 2026,
+    "partido": "CSV (Partido Popular Social Cristão - centro-direita)",
+    "curiosidade": "Único Grão-Ducado do mundo; PIB per capita #1 mundial; fundador UE; 'Coração da Europa'"
+  },
+  "MACEDONIA_DO_NORTE": {
+    "capital": "Escópia",
+    "moeda": "Denar (MKD)",
+    "lingua": "Macedônio e Albanês",
+    "presidente": "Gordana Siljanovska-Davkova",
+    "ano": 2026,
+    "partido": "VMRO-DPMNE (centro-direita)",
+    "curiosidade": "Disputa de nome com Grécia resolvida 2019 (Macedônia do Norte); Alexandre, o Grande nasceu aqui (Pela); Ohrid = Jerusalém dos Bálcãs"
+  },
+  "MADAGASCAR": {
+    "capital": "Antananarivo",
+    "moeda": "Ariary (MGA)",
+    "lingua": "Malgaxe e Francês",
+    "presidente": "Andry Rajoelina",
+    "ano": 2026,
+    "partido": "TGV (Jovens Determinados / MAPAR)",
+    "curiosidade": "4ª maior ilha do mundo; 90% fauna/flora endêmica (lêmures, baobás); separou da África há 160M anos"
+  },
+  "MALASIA": {
+    "capital": "Kuala Lumpur (oficial), Putrajaya (administrativa)",
+    "moeda": "Ringgit (MYR)",
+    "lingua": "Malaio (Bahasa Malaysia)",
+    "presidente": "Ibrahim Iskandar (Yang di-Pertuan Agong - Rei rotativo), Anwar Ibrahim (Primeiro-Ministro)",
+    "ano": 2026,
+    "partido": "PKR (Partido da Justiça Popular) - coalizão Unidade Nacional",
+    "curiosidade": "Único país com monarquia rotativa (9 sultanatos, 5 anos cada); Petronas Towers; multicultural (malaios, chineses, indianos)"
+  },
+  "MALAVI": {
+    "capital": "Lilongwe",
+    "moeda": "Kwacha (MWK)",
+    "lingua": "Inglês e Chichewa",
+    "presidente": "Lazarus Chakwera",
+    "ano": 2026,
+    "partido": "MCP (Partido do Congresso do Malaui)",
+    "curiosidade": "Lago Malaui = 3º maior da África, mais espécies de peixes do mundo (ciclídeos); 'Coração Quente da África'"
+  },
+  "MALDIVAS": {
+    "capital": "Malé",
+    "moeda": "Rufiyaa (MVR)",
+    "lingua": "Divehi",
+    "presidente": "Mohamed Muizzu",
+    "ano": 2026,
+    "partido": "Congresso Nacional do Povo (PNC)",
+    "curiosidade": "Menor país da Ásia; ponto mais alto = 2,4m; 1.192 ilhas de coral; ameaça existencial por elevação do mar"
+  },
+  "MALI": {
+    "capital": "Bamaco",
+    "moeda": "Franco CFA da África Ocidental (XOF)",
+    "lingua": "Francês",
+    "presidente": "Assimi Goïta (Presidente de Transição)",
+    "ano": 2026,
+    "partido": "Junta militar",
+    "curiosidade": "Timbuktu = centro intelectual medieval; Império Mali (Mansa Musa, homem mais rico da história); instrumentos musicais únicos"
+  },
+  "MALTA": {
+    "capital": "Valeta",
+    "moeda": "Euro (EUR)",
+    "lingua": "Maltês e Inglês",
+    "presidente": "Myriam Spiteri Debono",
+    "ano": 2026,
+    "partido": "Partido Trabalhista (centro-esquerda)",
+    "curiosidade": "Menor país da UE; templos megalíticos mais antigos que Stonehenge/Pirâmides; Cavaleiros de Malta; filme set popular"
+  },
+  "MARROCOS": {
+    "capital": "Rabat",
+    "moeda": "Dirham Marroquino (MAD)",
+    "lingua": "Árabe e Tamazight (Berbere)",
+    "presidente": "Mohammed VI (Rei), Aziz Akhannouch (Chefe de Governo)",
+    "ano": 2026,
+    "partido": "RNI (Agrupamento Nacional dos Independentes - liberal)",
+    "curiosidade": "Monarquia mais antiga do mundo árabe (dinastia Alauita, 1666); porta da África; Marrakech, Fez, Casablanca; reivindica Saara Ocidental"
+  },
+  "MAURICIO": {
+    "capital": "Porto Luís",
+    "moeda": "Rupia Mauriciana (MUR)",
+    "lingua": "Inglês, Francês, Crioulo Mauriciano",
+    "presidente": "Dharam Gokhool, Navin Ramgoolam (Primeiro-Ministro)",
+    "ano": 2026,
+    "partido": "Aliança de Mudança (coalizão)",
+    "curiosidade": "Único país africano com democracia plena (Economist); Dodo (extinto) era endêmico; paraíso fiscal; diversidade étnica única"
+  },
+  "MAURITANIA": {
+    "capital": "Nuaquixote",
+    "moeda": "Ouguiya (MRU)",
+    "lingua": "Árabe",
+    "presidente": "Mohamed Ould Ghazouani",
+    "ano": 2026,
+    "partido": "INSAF (Equidade)",
+    "curiosidade": "Último país a abolir escravidão (1981, criminalizada 2007); Olho do Saara (Richat); trens de ferro mais longos do mundo"
+  },
+  "MEXICO": {
+    "capital": "Cidade do México",
+    "moeda": "Peso Mexicano (MXN)",
+    "lingua": "Espanhol (68 línguas indígenas reconhecidas)",
+    "presidente": "Claudia Sheinbaum",
+    "ano": 2026,
+    "partido": "Morena (Movimento Regeneração Nacional - esquerda)",
+    "curiosidade": "Maior população hispanofalante; 35 Patrimônios UNESCO (líder Américas); Aztecas, Maias; 10º maior população; culinária Patrimônio UNESCO"
+  },
+  "MICRONESIA": {
+    "capital": "Palikir",
+    "moeda": "Dólar Americano (USD)",
+    "lingua": "Inglês",
+    "presidente": "Wesley Simina",
+    "ano": 2026,
+    "partido": "Sem partidos formais (política baseada em clãs/ilhas)",
+    "curiosidade": "607 ilhas no Pacífico (Estados Federados); Tratado de Livre Associação com EUA; Chuuk Lagoon = cemitério de navios WWII"
+  },
+  "MOÇAMBIQUE": {
+    "capital": "Maputo",
+    "moeda": "Metical (MZN)",
+    "lingua": "Português",
+    "presidente": "Daniel Chapo",
+    "ano": 2026,
+    "partido": "FRELIMO (Frente de Libertação de Moçambique)",
+    "curiosidade": "Costa do Índico 2.500km; Ilha de Moçambique (Patrimônio); gás natural descobertas massivas; guerra civil 1977-1992"
+  },
+  "MOLDAVIA": {
+    "capital": "Chisinau",
+    "moeda": "Leu Moldavo (MDL)",
+    "lingua": "Romeno (oficial), Russo, Gagauz",
+    "presidente": "Maia Sandu",
+    "ano": 2026,
+    "partido": "PAS (Partido Ação e Solidariedade - centro-direita, pró-UE)",
+    "curiosidade": "Um dos países mais pobres da Europa; disputa Transnístria (pró-Rússia); vinho famoso (Milestii Mici - maior adega mundo)"
+  },
+  "MONACO": {
+    "capital": "Mônaco (cidade-estado)",
+    "moeda": "Euro (EUR)",
+    "lingua": "Francês",
+    "presidente": "Albert II (Príncipe Soberano), Pierre Dartout (Ministro de Estado)",
+    "ano": 2026,
+    "partido": "União Monegasca (conservador)",
+    "curiosidade": "2º menor país do mundo; mais denso; GP F1 Monte Carlo; cassino; sem imposto de renda; 30% milionários"
+  },
+  "MONGOLIA": {
+    "capital": "Ulan Bator",
+    "moeda": "Tugrik (MNT)",
+    "lingua": "Mongol",
+    "presidente": "Ukhnaagiin Khürelsükh",
+    "ano": 2026,
+    "partido": "Povo Mongol (MAN) - ex-comunista",
+    "curiosidade": "Império Mongol (maior império contíguo história); Gengis Khan; 30% nômades; país menos denso do mundo (2 hab/km²)"
+  },
+  "MONTENEGRO": {
+    "capital": "Podgorica",
+    "moeda": "Euro (EUR) - uso unilateral",
+    "lingua": "Montenegrino, Sérvio, Bósnio, Albanês, Croata",
+    "presidente": "Jakov Milatović",
+    "ano": 2026,
+    "partido": "Europa Agora! (centro-direita)",
+    "curiosidade": "\"Montanha Negra\"; Baía de Kotor (fiordo mediterrâneo); independente 2006; OTAN 2017; praias e montanhas dramáticas"
+  },
+  "MIANMAR": {
+    "capital": "Naypyidaw (construída 2005), Rangum (antiga/econômica)",
+    "moeda": "Kyat (MMK)",
+    "lingua": "Birmanês",
+    "presidente": "Min Aung Hlaing (Chefe da Junta / Presidente interino)",
+    "ano": 2026,
+    "partido": "Tatmadaw (Exército) / USDP (proxy militar)",
+    "curiosidade": "Golpe 2021 derrubou governo civil (Aung San Suu Kyi); guerra civil étnica longa; pagodas douradas (Shwedagon); teca/joias"
+  },
+  "NAMIBIA": {
+    "capital": "Windhoek",
+    "moeda": "Dólar Namibiano (NAD) - paridade 1:1 com Rand",
+    "lingua": "Inglês, Africâner, Alemão, Oshiwambo",
+    "presidente": "Netumbo Nandi-Ndaitwah (eleita 2024, 1ª mulher presidente)",
+    "ano": 2026,
+    "partido": "SWAPO (Organização do Povo da África do Sudoeste)",
+    "curiosidade": "Deserto Namib (mais antigo mundo); Sossusvlei (dunas vermelhas); primeira constituição com proteção ambiental; diamantes/urânio"
+  },
+  "NAURU": {
+    "capital": "Yaren (de facto, sem capital oficial)",
+    "moeda": "Dólar Australiano (AUD)",
+    "lingua": "Nauruano e Inglês",
+    "presidente": "David Adeang",
+    "ano": 2026,
+    "partido": "Sem partidos formais",
+    "curiosidade": "3º menor país (21 km²); fosfato esgotado (era rico); obesidade #1 mundial; centro de detenção australiano"
+  },
+  "NEPAL": {
+    "capital": "Catmandu",
+    "moeda": "Rúpia Nepalesa (NPR)",
+    "lingua": "Nepalês",
+    "presidente": "Ram Chandra Paudel",
+    "ano": 2026,
+    "partido": "Congresso Nepali (centro) - coalizão",
+    "curiosidade": "Himalaias + Everest (8.848m); única bandeira não retangular; Buda nasceu aqui (Lumbini); nunca colonizado"
+  },
+  "NICARAGUA": {
+    "capital": "Manágua",
+    "moeda": "Córdoba (NIO)",
+    "lingua": "Espanhol",
+    "presidente": "Daniel Ortega (e Rosario Murillo VP)",
+    "ano": 2026,
+    "partido": "FSLN (Frente Sandinista de Libertação Nacional)",
+    "curiosidade": "Lago Nicarágua (único com tubarões de água doce); vulcões ativos; revolução sandinista 1979; autoritarismo crescente"
+  },
+  "NIGER": {
+    "capital": "Niamey",
+    "moeda": "Franco CFA da África Ocidental (XOF)",
+    "lingua": "Francês",
+    "presidente": "Abdourahamane Tiani (Chefe do Conselho Nacional de Salvaguarda da Pátria)",
+    "ano": 2026,
+    "partido": "Junta militar (golpe 2023)",
+    "curiosidade": "Maior reserva de urânio do mundo; 80% deserto Saara; país mais jovem (mediana 15 anos); fertilidade #1 mundial (6,8 filhos/mulher)"
+  },
+  "NIGERIA": {
+    "capital": "Abuja",
+    "moeda": "Naira (NGN)",
+    "lingua": "Inglês, Hausa, Iorubá, Igbo",
+    "presidente": "Bola Tinubu",
+    "ano": 2026,
+    "partido": "APC (Congresso de Todos os Progressistas)",
+    "curiosidade": "País mais populoso da África (220M+); Nollywood = 2ª maior indústria cinema; petróleo; 250+ etnias; Lagos = megacidade 20M+"
+  },
+  "NORUEGA": {
+    "capital": "Oslo",
+    "moeda": "Coroa Norueguesa (NOK)",
+    "lingua": "Norueguês (Bokmål e Nynorsk)",
+    "presidente": "Harald V (Rei), Jonas Gahr Støre (Primeiro-Ministro)",
+    "ano": 2026,
+    "partido": "Partido Trabalhista (centro-esquerda)",
+    "curiosidade": "Fundos soberanos maior do mundo ($1,5T+ do petróleo); fiordes; Prêmio Nobel da Paz (Oslo); sol da meia-noite"
+  },
+  "NOVA_ZELANDIA": {
+    "capital": "Wellington",
+    "moeda": "Dólar Neozelandês (NZD)",
+    "lingua": "Inglês, Maori, Língua de Sinais NZ",
+    "presidente": "Christopher Luxon (Primeiro-Ministro), Rei Carlos III (Chefe de Estado)",
+    "ano": 2026,
+    "partido": "Partido Nacional (centro-direita)",
+    "curiosidade": "Primeiro país a dar voto às mulheres (1893); Senhor dos Anéis filmado aqui; mais ovelhas que pessoas; nuclear-free"
+  },
+  "OMA": {
+    "capital": "Mascate",
+    "moeda": "Rial Omanense (OMR) - 3ª moeda mais valorizada",
+    "lingua": "Árabe",
+    "presidente": "Haitham bin Tariq (Sultão)",
+    "ano": 2026,
+    "partido": "Monarquia absoluta (sem partidos)",
+    "curiosidade": "Sultanato mais antigo do mundo árabe independente; frankincense (incenso); portas do Golfo; neutralidade regional"
+  },
+  "PAISES_BAIXOS": {
+    "capital": "Amsterdã (constitucional), Haia (sede governo)",
+    "moeda": "Euro (EUR)",
+    "lingua": "Holandês, Frísio (co-oficial)",
+    "presidente": "Willem-Alexander (Rei), Dick Schoof (Primeiro-Ministro)",
+    "ano": 2026,
+    "partido": "NSC (Novo Contrato Social - centro) / PVV (Liberdade - direita) - coalizão complexa",
+    "curiosidade": "Países Baixos ≠ Holanda (2 províncias); 1/3 abaixo nível mar; moinhos, tulipas, bicicletas; tolerância histórica; porto Roterdã"
+  },
+  "PALAU": {
+    "capital": "Ngerulmud (menos populosa capital mundo - 400 hab.), Koror (maior cidade)",
+    "moeda": "Dólar Americano (USD)",
+    "lingua": "Palauano e Inglês",
+    "presidente": "Surangel Whipps Jr.",
+    "ano": 2026,
+    "partido": "Sem partidos formais",
+    "curiosidade": "Primeiro santuário de tubarões do mundo; 80% águas protegidas; Rock Islands (Patrimônio); Tratado Livre Associação EUA"
+  },
+  "PANAMA": {
+    "capital": "Cidade do Panamá",
+    "moeda": "Balboa (PAB) - paridade 1:1 USD + Dólar Americano (circula)",
+    "lingua": "Espanhol",
+    "presidente": "José Raúl Mulino",
+    "ano": 2026,
+    "partido": "Realizando Metas (RM - centro-direita)",
+    "curiosidade": "Canal do Panamá (maravilha engenharia); único lugar ver sol nascer no Pacífico e se pôr no Atlântico; hub bancário/logística"
+  },
+  "PAPUA_NOVA_GUINE": {
+    "capital": "Port Moresby",
+    "moeda": "Kina (PGK)",
+    "lingua": "Inglês, Tok Pisin, Hiri Motu, 840+ línguas indígenas (mais do mundo)",
+    "presidente": "James Marape (Primeiro-Ministro), Rei Carlos III (Chefe de Estado)",
+    "ano": 2026,
+    "partido": "PANGU Pati",
+    "curiosidade": "País mais linguisticamente diverso (12% línguas mundiais); terras altas isoladas até 1930; tribos não contatadas; Ouro/cobre/gás"
+  },
+  "PAQUISTAO": {
+    "capital": "Islamabade",
+    "moeda": "Rúpia Paquistanesa (PKR)",
+    "lingua": "Urdu e Inglês",
+    "presidente": "Asif Ali Zardari",
+    "ano": 2026,
+    "partido": "PPP (Partido Popular do Paquistão - centro-esquerda)",
+    "curiosidade": "Criado partição Índia 1947; 6ª população mundial; K2 (2º pico); arsenal nuclear; cricket paixão nacional; instabilidade política"
+  },
+  "PARAGUAI": {
+    "capital": "Assunção",
+    "moeda": "Guarani (PYG)",
+    "lingua": "Espanhol e Guarani (oficiais - único país bilingue América espanhola)",
+    "presidente": "Santiago Peña",
+    "ano": 2026,
+    "partido": "ANR (Associação Nacional Republicana - Partido Colorado - direita)",
+    "curiosidade": "Guerra da Tríplice Aliança (1864-70) dizimou 70-90% população masculina; Itaipu (maior hidrelétrica produção); Chaco seco"
+  },
+  "PERU": {
+    "capital": "Lima",
+    "moeda": "Sol (PEN)",
+    "lingua": "Espanhol, Quíchua, Aimará",
+    "presidente": "Dina Boluarte",
+    "ano": 2026,
+    "partido": "Independente (ex-Peru Livre - esquerda) / Congresso controlado por direita",
+    "curiosidade": "Império Inca (Machu Picchu); 3 regiões (costa, serra, selva); origem da batata (3.000+ variedades); ceviche; Nazca Lines"
+  },
+  "POLONIA": {
+    "capital": "Varsóvia",
+    "moeda": "Zloty (PLN)",
+    "lingua": "Polonês",
+    "presidente": "Andrzej Duda",
+    "ano": 2026,
+    "partido": "PiS (Lei e Justiça - direita nacional-conservadora)",
+    "curiosidade": "Destruída na 2ª Guerra, reconstruída; Solidarność (primeiro sindicato livre bloco soviético); João Paulo II; economia 'tigre' UE"
+  },
+  "PORTUGAL": {
+    "capital": "Lisboa",
+    "moeda": "Euro (EUR)",
+    "lingua": "Português",
+    "presidente": "Marcelo Rebelo de Sousa",
+    "ano": 2026,
+    "partido": "PSD (Partido Social Democrata - centro-direita) - governo minoritário",
+    "curiosidade": "Império global pioneiro (séc. XV-XVI); fronteira mais antiga Europa (1297); fado, azulejos, bacalhau, pastel de nata; Carnation Revolution 1974"
+  },
+  "QUENIA": {
+    "capital": "Nairóbi",
+    "moeda": "Xelim Queniano (KES)",
+    "lingua": "Inglês e Suaili",
+    "presidente": "William Ruto",
+    "ano": 2026,
+    "partido": "UDA (Aliança Democrática Unida)",
+    "curiosidade": "Berço humanidade (Turkana Boy); Grandes Migrações (Masai Mara); corredores de elite; hub tech 'Silicon Savannah'; Nairobi = única capital com parque nacional"
+  },
+  "QUIRGUIZISTAO": {
+    "capital": "Bishkek",
+    "moeda": "Som (KGS)",
+    "lingua": "Quirguiz e Russo",
+    "presidente": "Sadyr Japarov",
+    "ano": 2026,
+    "partido": "Mekenchil (Patriotas)",
+    "curiosidade": "Suíça da Ásia Central (montanhas 94% território); nômades; yurts; cavalo ferrado (koulan); Revolução Tulipas 2005/2010"
+  },
+  "REINO_UNIDO": {
+    "capital": "Londres",
+    "moeda": "Libra Esterlina (GBP)",
+    "lingua": "Inglês",
+    "presidente": "Keir Starmer (Primeiro-Ministro), Carlos III (Rei)",
+    "ano": 2026,
+    "partido": "Partido Trabalhista (centro-esquerda)",
+    "curiosidade": "Império 'onde sol nunca se punha'; Revolução Industrial; Common Law; NHS; Brexit 2020; 4 nações (Inglaterra, Escócia, País de Gales, NI)"
+  },
+  "REPUBLICA_CENTRO_AFRICANA": {
+    "capital": "Bangui",
+    "moeda": "Franco CFA da África Central (XAF)",
+    "lingua": "Francês e Sango",
+    "presidente": "Faustin-Archange Touadéra",
+    "ano": 2026,
+    "partido": "MCU (Movimento Corações Unidos)",
+    "curiosidade": "Um dos países mais pobres/instáveis; recursos (diamantes, ouro, urânio) não beneficiam população; floresta tropical; pigmeus"
+  },
+  "REPUBLICA_DOMINICANA": {
+    "capital": "Santo Domingo",
+    "moeda": "Peso Dominicano (DOP)",
+    "lingua": "Espanhol",
+    "presidente": "Luis Abinader",
+    "ano": 2026,
+    "partido": "PRM (Partido Revolucionário Moderno - centro)",
+    "curiosidade": "Primeiro assentamento europeu Américas (1496); compartilha Hispaniola com Haiti; beisebol paixão; Punta Cana turismo; merengue/bachata"
+  },
+  "ROMENIA": {
+    "capital": "Bucareste",
+    "moeda": "Leu (RON)",
+    "lingua": "Romeno",
+    "presidente": "Klaus Iohannis",
+    "ano": 2026,
+    "partido": "PNL (Partido Nacional Liberal - centro-direita) - coalizão",
+    "curiosidade": "Língua românica oriental; Drácula (Vlad, o Empalador) inspirou Bram Stoker; Delta Danúbio (Patrimônio); Ceaușescu executado 1989"
+  },
+  "RUANDA": {
+    "capital": "Kigali",
+    "moeda": "Franco Ruandês (RWF)",
+    "lingua": "Quiniaruanda, Inglês, Francês, Suaili",
+    "presidente": "Paul Kagame",
+    "ano": 2026,
+    "partido": "FPR (Frente Patriótica Ruandesa)",
+    "curiosidade": "Genocídio 1994 (800k mortos em 100 dias); recuperação notável; 'Singapura da África'; plástico banido; gorilas montanha (Virunga)"
+  },
+  "RUSSIA": {
+    "capital": "Moscou",
+    "moeda": "Rublo (RUB)",
+    "lingua": "Russo",
+    "presidente": "Vladimir Putin",
+    "ano": 2026,
+    "partido": "Rússia Unida",
+    "curiosidade": "Maior país do mundo (17M km², 11 fusos); Transiberiana; literatura (Tolstói, Dostoiévski); ballet; espaço (Gagarin); guerra Ucrânia 2022+"
+  },
+  "SAMOA": {
+    "capital": "Apia",
+    "moeda": "Tala (WST)",
+    "lingua": "Samoano e Inglês",
+    "presidente": "Tuimalealiifano Vaaletoa Sualauvi II (Chefe de Estado), Fiamē Naomi Mataʻafa (Primeira-Ministra)",
+    "ano": 2026,
+    "partido": "FAST (Aliança para a Prosperidade)",
+    "curiosidade": "Mudou lado da data internacional (2011); fa'a Samoa (cultura comunitária); tatuagem tradicional (pe'a); obesidade alta; rúgbi paixão"
+  },
+  "SAO_TOME_E_PRINCIPE": {
+    "capital": "São Tomé",
+    "moeda": "Dobra (STN)",
+    "lingua": "Português",
+    "presidente": "Carlos Vila Nova",
+    "ano": 2026,
+    "partido": "ADI (Ação Democrática Independente)",
+    "curiosidade": "2 ilhas vulcânicas no Golfo da Guiné; cacau/café; 'Ilhas do Meio do Mundo' (perto linha Equador + Meridiano Greenwich); democracia estável"
+  },
+  "SENEGAL": {
+    "capital": "Dacar",
+    "moeda": "Franco CFA da África Ocidental (XOF)",
+    "lingua": "Francês, Uolofe",
+    "presidente": "Bassirou Diomaye Faye",
+    "ano": 2026,
+    "partido": "PASTEF (Patriotas Africanos do Senegal para o Trabalho, Ética e Fraternidade - esquerda pan-africanista)",
+    "curiosidade": "Ponta mais ocidental África (Almadies); Ilha Gorée (memorial escravidão); Teranga (hospitalidade); wrestling nacional (laamb); estabilidade democrática"
+  },
+  "SERVIA": {
+    "capital": "Belgrado",
+    "moeda": "Dinar Sérvio (RSD)",
+    "lingua": "Sérvio",
+    "presidente": "Aleksandar Vučić",
+    "ano": 2026,
+    "partido": "SNS (Partido Progressista Sérvio - centro-direita/populista)",
+    "curiosidade": "Belgrado = uma das cidades mais antigas Europa; não reconhece Kosovo; Tesla nasceu aqui (croata étnico); rakija; saíram Iugoslávia 2006"
+  },
+  "SEICHELES": {
+    "capital": "Victoria",
+    "moeda": "Rupia das Seicheles (SCR)",
+    "lingua": "Crioulo Seselwa, Inglês, Francês",
+    "presidente": "Wavel Ramkalawan",
+    "ano": 2026,
+    "partido": "LDS (Linyon Demokratik Seselwa)",
+    "curiosidade": "115 ilhas no Índico; menor população estado soberano África (~100k); coco de mer (maior semente); tartarugas gigantes; paraíso conservação"
+  },
+  "SERRA_LEOA": {
+    "capital": "Freetown",
+    "moeda": "Leone (SLL/SLE - redenominação 2022)",
+    "lingua": "Inglês, Crioulo (Krio)",
+    "presidente": "Julius Maada Bio",
+    "ano": 2026,
+    "partido": "SLPP (Partido do Povo de Serra Leoa)",
+    "curiosidade": "Fundada para escravos libertos (1787); diamantes de sangue (guerra civil 1991-2002); Ebola 2014; praias lindas; algodão"
+  },
+  "SINGAPURA": {
+    "capital": "Singapura (cidade-estado)",
+    "moeda": "Dólar de Singapura (SGD)",
+    "lingua": "Inglês, Malaio, Mandarim, Tâmil",
+    "presidente": "Tharman Shanmugaratnam, Lawrence Wong (Primeiro-Ministro)",
+    "ano": 2026,
+    "partido": "PAP (Partido de Ação Popular - centro-direita, dominante desde 1959)",
+    "curiosidade": "De 3º mundo a 1º em uma geração (Lee Kuan Yew); porto #2 mundo; hub financeiro/aviação; leis estritas (chicote, goma); jardins na cidade"
+  },
+  "SIRIA": {
+    "capital": "Damasco",
+    "moeda": "Libra Síria (SYP) - colapso total",
+    "lingua": "Árabe",
+    "presidente": "Bashar al-Assad (até dez/2024) / Ahmed al-Sharaa (líder HTS, governo de transição 2025+)",
+    "ano": 2026,
+    "partido": "Baath (até 2024) / Transição HTS (2025+)",
+    "curiosidade": "Damasco = cidade habitada continuamente mais antiga mundo; Guerra Civil 2011+ (500k+ mortos, milhões refugiados); Palmira; Berço civilização"
+  },
+  "SOMALIA": {
+    "capital": "Mogadíscio",
+    "moeda": "Xelim Somali (SOS)",
+    "lingua": "Somali e Árabe",
+    "presidente": "Hassan Sheikh Mohamud",
+    "ano": 2026,
+    "partido": "UPD (União para Desenvolvimento e Progresso)",
+    "curiosidade": "Estado frágil há décadas; Al-Shabaab; pirataria (diminuiu); costa mais longa África (3.333 km); clãs (qabil) base social; diáspora enorme"
+  },
+  "SRI_LANKA": {
+    "capital": "Sri Jayawardenepura Kotte (legislativa), Colombo (executiva/judiciária)",
+    "moeda": "Rúpia do Sri Lanka (LKR)",
+    "lingua": "Cingalês e Tâmil",
+    "presidente": "Anura Kumara Dissanayake",
+    "ano": 2026,
+    "partido": "JVP/NPP (Poder Popular Nacional - esquerda)",
+    "curiosidade": "Antiga Ceilão; chá (Ceylon tea) famoso; 8 Patrimônios UNESCO; guerra civil 26 anos (Tigres Tâmeis 2009); crise econômica 2022; elefantes/leopardos"
+  },
+  "ST_KITTS_E_NEVIS": {
+    "capital": "Basseterre",
+    "moeda": "Dólar do Caribe Oriental (XCD)",
+    "lingua": "Inglês",
+    "presidente": "Marcella Liburd (Governadora-Geral), Terrance Drew (Primeiro-Ministro)",
+    "ano": 2026,
+    "partido": "Partido Trabalhista de São Cristóvão e Nevis",
+    "curiosidade": "Menor país das Américas (área e população); cidadania por investimento pioneira; vulcão Nevis; Alexander Hamilton nasceu aqui"
+  },
+  "ST_LUCIA": {
+    "capital": "Castries",
+    "moeda": "Dólar do Caribe Oriental (XCD)",
+    "lingua": "Inglês",
+    "presidente": "Errol Charles (Governador-Geral), Philip J. Pierre (Primeiro-Ministro)",
+    "ano": 2026,
+    "partido": "Partido Trabalhista de Santa Lúcia",
+    "curiosidade": "Pitons (Patrimônio UNESCO - picos vulcânicos gêmeos); drive-in vulcão (Soufrière); 2 ganhadores Nobel (Arthur Lewis economia, Derek Walcott literatura)"
+  },
+  "ST_VICENTE_E_GRANADINAS": {
+    "capital": "Kingstown",
+    "moeda": "Dólar do Caribe Oriental (XCD)",
+    "lingua": "Inglês",
+    "presidente": "Susan Dougan (Governadora-Geral), Ralph Gonsalves (Primeiro-Ministro)",
+    "ano": 2026,
+    "partido": "Partido da Unidade Trabalhista",
+    "curiosidade": "32 ilhas (9 habitadas); La Soufrière vulcão ativo (erupção 2021); filmagens Piratas do Caribe; arco e flecha esporte nacional"
+  },
+  "SUDAO": {
+    "capital": "Cartum",
+    "moeda": "Libra Sudanesa (SDG)",
+    "lingua": "Árabe e Inglês",
+    "presidente": "Abdel Fattah al-Burhan (Chefe do Conselho Soberano)",
+    "ano": 2026,
+    "partido": "Junta militar / conflito civil (RSF vs Exército)",
+    "curiosidade": "Guerra civil 2023+ (Cartum destruída); pirâmides de Meroé (mais que Egito); Nilo Azul + Branco se encontram; Darfur; maior país África até 2011"
+  },
+  "SUDÃO_DO_SUL": {
+    "capital": "Juba",
+    "moeda": "Libra Sul-Sudanesa (SSP)",
+    "lingua": "Inglês",
+    "presidente": "Salva Kiir Mayardit",
+    "ano": 2026,
+    "partido": "SPLM (Movimento Popular de Libertação do Sudão)",
+    "curiosidade": "País mais novo do mundo (2011); guerra civil interna; petróleo mas oleoduto passa pelo Sudão; vaca = moeda social/dote; Nilotes (povos mais altos mundo)"
+  },
+  "SUÉCIA": {
+    "capital": "Estocolmo",
+    "moeda": "Coroa Sueca (SEK)",
+    "lingua": "Sueco",
+    "presidente": "Carl XVI Gustaf (Rei), Ulf Kristersson (Primeiro-Ministro)",
+    "ano": 2026,
+    "partido": "Moderados (centro-direita) - coalizão com apoio Democratas Suecos",
+    "curiosidade": "Prêmio Nobel (Estocolmo); neutralidade histórica (OTAN 2024); IKEA, Spotify, Volvo, Skype; fika (café cultural); 100.000 lagos; Estocolmo = Veneza do Norte"
+  },
+  "SUÍÇA": {
+    "capital": "Berna (cidade federal, não capital oficial)",
+    "moeda": "Franco Suíço (CHF)",
+    "lingua": "Alemão, Francês, Italiano, Romanche",
+    "presidente": "Viola Amherd (Presidente da Confederação 2024, rotativo anual)",
+    "ano": 2026,
+    "partido": "Conselho Federal (colegiado 7 partidos: SVP, SP, Centro, FDP, Verdes)",
+    "curiosidade": "Neutralidade armada (desde 1815); democracia direta (referendos); bancos; relógios; chocolate; queijo; CERN; Cruz Vermelha; 26 cantões"
+  },
+  "SURINAME": {
+    "capital": "Paramaribo",
+    "moeda": "Dólar Surinamês (SRD)",
+    "lingua": "Holandês",
+    "presidente": "Chan Santokhi",
+    "ano": 2026,
+    "partido": "VHP (Partido Reformista Progressista)",
+    "curiosidade": "Único país sul-americano língua holandesa; 93% floresta; diversidade étnica única (indianos, javaneses, crioulos, marrons, chineses, indígenas); Paramaribo centro histórico UNESCO"
+  },
+  "TAILANDIA": {
+    "capital": "Bangkok",
+    "moeda": "Baht (THB)",
+    "lingua": "Tailandês",
+    "presidente": "Vajiralongkorn (Rei), Paetongtarn Shinawatra (Primeira-Ministra)",
+    "ano": 2026,
+    "partido": "Pheu Thai (populista) - coalizão complexa com militares",
+    "curiosidade": "Único país Sudeste Asiático nunca colonizado; Siam; templo do Buda Esmeralda; muay thai; turismo massivo; golpe militar frequente (13+ desde 1932)"
+  },
+  "TAIWAN": {
+    "capital": "Taipé",
+    "moeda": "Novo Dólar Taiwanês (TWD)",
+    "lingua": "Mandarim, Taiwanês (Hokkien), Hakka, Indígenas",
+    "presidente": "Lai Ching-te",
+    "ano": 2026,
+    "partido": "DPP (Partido Democrático Progressista - independentista)",
+    "curiosidade": "República da China (nome oficial); reivindicada pela RPC; democracia vibrante; TSMC (maior fábrica chips mundo); 'Tigre Asiático'; Status quo delicado"
+  },
+  "TAJIQUISTAO": {
+    "capital": "Duchambé",
+    "moeda": "Somoni (TJS)",
+    "lingua": "Tajique (persa) e Russo",
+    "presidente": "Emomali Rahmon",
+    "ano": 2026,
+    "partido": "PDP (Partido Democrático Popular)",
+    "curiosidade": "93% montanhoso (Pamir = 'Teto do Mundo'); civil guerra 1992-97; Ismaelitas (Aga Khan); hidroelétrico potencial; mais remoto capital Ásia Central"
+  },
+  "TANZÂNIA": {
+    "capital": "Dodoma (oficial), Dar es Salaam (comercial)",
+    "moeda": "Xelim Tanzaniano (TZS)",
+    "lingua": "Suaili e Inglês",
+    "presidente": "Samia Suluhu Hassan",
+    "ano": 2026,
+    "partido": "CCM (Partido da Revolução - dominante desde independência)",
+    "curiosidade": "Kilimanjaro (teto África); Serengeti (migração); Ngorongoro; Zanzibar (ilha especiarias); Julius Nyerere (pai nação, ujamaa); 120+ etnias pacíficas"
+  },
+  "TIMOR_LESTE": {
+    "capital": "Díli",
+    "moeda": "Dólar Americano (USD) + Centavos Timorenses",
+    "lingua": "Tétum e Português",
+    "presidente": "José Ramos-Horta",
+    "ano": 2026,
+    "partido": "CNRT (Congresso Nacional de Reconstrução de Timor)",
+    "curiosidade": "País mais novo Ásia (2002); 24 anos ocupação indonésia; café orgânico; 97% católico; 'Ilha do Coral' (biodiversidade marinha)"
+  },
+  "TOGO": {
+    "capital": "Lomé",
+    "moeda": "Franco CFA da África Ocidental (XOF)",
+    "lingua": "Francês",
+    "presidente": "Faure Gnassingbé",
+    "ano": 2026,
+    "partido": "UNIR (União pela República)",
+    "curiosidade": "Dinastia Gnassingbé (pai 38 anos, filho 19+ anos); porto águas profundas; fosfato; mercado fetiche (vodu); escravos saíam daqui"
+  },
+  "TONGA": {
+    "capital": "Nuku'alofa",
+    "moeda": "Pa'anga (TOP)",
+    "lingua": "Tongano e Inglês",
+    "presidente": "Tupou VI (Rei), Siaosi Sovaleni (Primeiro-Ministro)",
+    "ano": 2026,
+    "partido": "Sem partidos formais (nobres + eleitos)",
+    "curiosidade": "Única monarquia do Pacífico; nunca colonizada; erupção vulcão Hunga Tonga 2022 (maior século XXI); obesidade alta; rúgbi; domingo sagrado (nada funciona)"
+  },
+  "TRINDADE_E_TOBAGO": {
+    "capital": "Port of Spain",
+    "moeda": "Dólar de Trindade e Tobago (TTD)",
+    "lingua": "Inglês",
+    "presidente": "Christine Kangaloo, Stuart Young (Primeiro-Ministro)",
+    "ano": 2026,
+    "partido": "PNM (Movimento Nacional Popular)",
+    "curiosidade": "Carnaval famoso; aço (steelpan) inventado aqui; petróleo/gás (mais rico Caribe per capita); pitch lake (maior asfalto natural); diversidade indo-afro"
+  },
+  "TUNÍSIA": {
+    "capital": "Túnis",
+    "moeda": "Dinar Tunisino (TND)",
+    "lingua": "Árabe",
+    "presidente": "Kais Saied",
+    "ano": 2026,
+    "partido": "Independente (populista, concentrou poder 2021+)",
+    "curiosidade": "Berço Primavera Árabe (2010-11); Cartago (fenícios/romanos); única democracia 'livre' mundo árabe (Freedom House, até 2021); azeite/ tâmaras; Star Wars filmado (Tatooine)"
+  },
+  "TURCOMENISTAO": {
+    "capital": "Asgabade",
+    "moeda": "Manat (TMT)",
+    "lingua": "Turcomeno",
+    "presidente": "Serda Berdimuhamedov",
+    "ano": 2026,
+    "partido": "PDT (Partido Democrático do Turquemenistão)",
+    "curiosidade": "Coreia do Norte da Ásia Central; porta do inferno (Darvaza - cratera queimando 50+ anos); mármore branco cidade; culto personalidade; gás natural 4º reserva mundial"
+  },
+  "TURQUIA": {
+    "capital": "Ancara",
+    "moeda": "Lira Turca (TRY) - alta inflação",
+    "lingua": "Turco",
+    "presidente": "Recep Tayyip Erdoğan",
+    "ano": 2026,
+    "partido": "AKP (Partido da Justiça e Desenvolvimento - islamista conservador)",
+    "curiosidade": "Ponte Europa-Ásia (Bósforo); Istambul (ex-Constantinopla) capital 3 impérios; Capadócia; Hagia Sophia; 19 Patrimônios UNESCO; chá/tapetes/hamam"
+  },
+  "TUVALU": {
+    "capital": "Funafuti",
+    "moeda": "Dólar Australiano (AUD) + Dólar Tuvaluano",
+    "lingua": "Tuvaluano e Inglês",
+    "presidente": "Feleti Teo",
+    "ano": 2026,
+    "partido": "Sem partidos formais",
+    "curiosidade": "4º menor país (26 km²); .tv domínio = receita significativa; linha de data; ameaça existencial mar; 3 ilhas habitadas; pista pouso = estrada principal"
+  },
+  "UCRÂNIA": {
+    "capital": "Kiev",
+    "moeda": "Hryvnia (UAH)",
+    "lingua": "Ucraniano",
+    "presidente": "Volodymyr Zelensky",
+    "ano": 2026,
+    "partido": "Servo do Povo (centro/populista)",
+    "curiosidade": "Maior país inteiramente na Europa; 'Celeiro da Europa'; Chernobyl 1986; guerra Rússia 2022+; cultura vibrante (bandura, pysanky, borscht); IT/agronegócio"
+  },
+  "UGANDA": {
+    "capital": "Campala",
+    "moeda": "Xelim Ugandense (UGX)",
+    "lingua": "Inglês e Suaili",
+    "presidente": "Yoweri Museveni",
+    "ano": 2026,
+    "partido": "NRM (Movimento de Resistência Nacional)",
+    "curiosidade": "Museveni no poder desde 1986 (38+ anos); fonte do Nilo (Jinja); gorilas montanha (Bwindi); 'Pérola da África' (Churchill); população muito jovem; café"
+  },
+  "URUGUAI": {
+    "capital": "Montevidéu",
+    "moeda": "Peso Uruguaio (UYU)",
+    "lingua": "Espanhol",
+    "presidente": "Yamandú Orsi (eleito nov/2024, posse mar/2025)",
+    "ano": 2026,
+    "partido": "Frente Ampla (esquerda)",
+    "curiosidade": "Suíça da América (estabilidade, leis progressistas); 1º maconha legal (2013); 1º casamento gay América Latina; carne/ lã; 3,5M hab + 12M vacas; tango (com ARG)"
+  },
+  "UZBEQUISTAO": {
+    "capital": "Tashkent",
+    "moeda": "Som (UZS)",
+    "lingua": "Uzbeque",
+    "presidente": "Shavkat Mirziyoyev",
+    "ano": 2026,
+    "partido": "Partido Liberal Democrata (ex-comunista, reformista)",
+    "curiosidade": "Rota da Seda (Samarcanda, Bujara, Khiva - Patrimônios); algodão 'ouro branco' (trabalho forçado histórico); duplamente sem litoral; reformas abertura pós-2016; plov (arroz nacional)"
+  },
+  "VANUATU": {
+    "capital": "Port Vila",
+    "moeda": "Vatu (VUV)",
+    "lingua": "Bislama, Inglês, Francês",
+    "presidente": "Nikenike Vurobaravu, Charlot Salwai (Primeiro-Ministro)",
+    "ano": 2026,
+    "partido": "Reunião dos Movimentos de Mudança (RMC)",
+    "curiosidade": "83 ilhas vulcânicas; 'País mais feliz do mundo' (Happy Planet Index antigo); cargo cults (John Frum); risco desastres #1 mundial; bungee jumping origin (naghol)"
+  },
+  "VATICANO": {
+    "capital": "Cidade do Vaticano",
+    "moeda": "Euro (EUR) - uso próprio (moedas colecionáveis)",
+    "lingua": "Italiano, Latim (oficial Santa Sé)",
+    "presidente": "Papa Francisco (Soberano), Pietro Parolin (Secretário de Estado)",
+    "ano": 2026,
+    "partido": "Teocracia absoluta (Igreja Católica)",
+    "curiosidade": "Menor país do mundo (0,44 km²); centro espiritual 1,3 bi católicos; Capela Sistina (Michelangelo); Arquivo Secreto; Guarda Suíça; sem nascimento (cidadania por função)"
+  },
+  "VENEZUELA": {
+    "capital": "Caracas",
+    "moeda": "Bolívar (VES) - hiperinflação, dólar amplamente usado",
+    "lingua": "Espanhol",
+    "presidente": "Nicolás Maduro (contestado - oposição alega fraude 2024)",
+    "ano": 2026,
+    "partido": "PSUV (Partido Socialista Unido da Venezuela)",
+    "curiosidade": "Maiores reservas petróleo mundo; crise humanitária (7M+ migrantes); Bolívar (libertador); Angel Falls (salto mais alto 979m); tepuis (mesas montanhas); arepas"
+  },
+  "VIETNAM": {
+    "capital": "Hanói",
+    "moeda": "Dong (VND)",
+    "lingua": "Vietnamita",
+    "presidente": "Lương Cường (eleito out/2024), Pham Minh Chinh (Primeiro-Ministro)",
+    "ano": 2026,
+    "partido": "PCV (Partido Comunista do Vietnã)",
+    "curiosidade": "Guerra Vietnam (EUA) / Guerra Americana (VN); reunificação 1975; Doi Moi 1986 (reforma mercado); 2º exportador café; 97M hab; motos dominam trânsito; Ha Long Bay"
+  },
+  "ZAMBIA": {
+    "capital": "Lusaca",
+    "moeda": "Kwacha (ZMW)",
+    "lingua": "Inglês",
+    "presidente": "Hakainde Hichilema",
+    "ano": 2026,
+    "partido": "UPND (Partido Unido para Desenvolvimento Nacional)",
+    "curiosidade": "Cataratas Vitória (com Zimbábue); cobre (maior exportador África); 'País mais pacífico África' (índice paz); default dívida 2020 (reestruturado); safáris walking"
+  },
+  "ZIMBABUE": {
+    "capital": "Harare",
+    "moeda": "Dólar Zimbabuano (ZWL/ZWG - nova moeda 2024), USD amplamente usado",
+    "lingua": "Inglês, Xona, Ndebele",
+    "presidente": "Emmerson Mnangagwa",
+    "ano": 2026,
+    "partido": "ZANU-PF (União Nacional Africana de Zimbábue - Frente Patriótica)",
+    "curiosidade": "Ex-Rodésia; hiperinflação recorde 2008 (100 trilhões %); Mugabe 37 anos; Grande Zimbábue (ruínas medievais); Victoria Falls; 'Pão da África' (antes crise); alfabetização alta"
+  }
+}

@@ -1,0 +1,188 @@
+{
+    "BRASIL": {
+        "capital": "Brasília",
+        "presidente": "Luiz Inácio Lula da Silva",
+        "lingua": "Português",
+        "curiosidade": "Maior país da América do Sul e quinto maior do mundo"
+    },
+    "EUA": {
+        "capital": "Washington D.C.",
+        "presidente": "Donald Trump",
+        "lingua": "Inglês",
+        "curiosidade": "Terceiro país mais populoso do mundo"
+    },
+    "ARGENTINA": {
+        "capital": "Buenos Aires",
+        "presidente": "Javier Milei",
+        "lingua": "Espanhol",
+        "curiosidade": "Segundo maior país da América do Sul"
+    },
+    "CHILE": {
+        "capital": "Santiago",
+        "presidente": "Gabriel Boric",
+        "lingua": "Espanhol",
+        "curiosidade": "País mais longo do mundo no sentido norte-sul"
+    },
+    "PERU": {
+        "capital": "Lima",
+        "presidente": "Dina Boluarte",
+        "lingua": "Espanhol",
+        "curiosidade": "Lar das ruínas de Machu Picchu"
+    },
+    "COLÔMBIA": {
+        "capital": "Bogotá",
+        "presidente": "Gustavo Petro",
+        "lingua": "Espanhol",
+        "curiosidade": "Segundo país mais biodiverso do mundo"
+    },
+    "VENEZUELA": {
+        "capital": "Caracas",
+        "presidente": "Nicolás Maduro",
+        "lingua": "Espanhol",
+        "curiosidade": "Possui as maiores reservas de petróleo do mundo"
+    },
+    "MÉXICO": {
+        "capital": "Cidade do México",
+        "presidente": "Claudia Sheinbaum",
+        "lingua": "Espanhol",
+        "curiosidade": "Décimo país mais populoso do mundo"
+    },
+    "CANADÁ": {
+        "capital": "Ottawa",
+        "presidente": "Justin Trudeau",
+        "lingua": "Inglês e Francês",
+        "curiosidade": "Segundo maior país do mundo em área"
+    },
+    "CUBA": {
+        "capital": "Havana",
+        "presidente": "Miguel Díaz-Canel",
+        "lingua": "Espanhol",
+        "curiosidade": "Maior ilha do Caribe"
+    },
+    "REINO UNIDO": {
+        "capital": "Londres",
+        "presidente": "Keir Starmer",
+        "lingua": "Inglês",
+        "curiosidade": "Composto por Inglaterra, Escócia, País de Gales e Irlanda do Norte"
+    },
+    "FRANÇA": {
+        "capital": "Paris",
+        "presidente": "Emmanuel Macron",
+        "lingua": "Francês",
+        "curiosidade": "País mais visitado do mundo"
+    },
+    "ALEMANHA": {
+        "capital": "Berlim",
+        "presidente": "Frank-Walter Steinmeier",
+        "lingua": "Alemão",
+        "curiosidade": "Maior economia da Europa"
+    },
+    "ITÁLIA": {
+        "capital": "Roma",
+        "presidente": "Sergio Mattarella",
+        "lingua": "Italiano",
+        "curiosidade": "Lar do Império Romano"
+    },
+    "ESPANHA": {
+        "capital": "Madri",
+        "presidente": "Pedro Sánchez",
+        "lingua": "Espanhol",
+        "curiosidade": "Segundo maior país da União Europeia"
+    },
+    "PORTUGAL": {
+        "capital": "Lisboa",
+        "presidente": "Marcelo Rebelo de Sousa",
+        "lingua": "Português",
+        "curiosidade": "Um dos países mais antigos da Europa"
+    },
+    "RÚSSIA": {
+        "capital": "Moscou",
+        "presidente": "Vladimir Putin",
+        "lingua": "Russo",
+        "curiosidade": "Maior país do mundo em área"
+    },
+    "UCRÂNIA": {
+        "capital": "Kiev",
+        "presidente": "Volodymyr Zelensky",
+        "lingua": "Ucraniano",
+        "curiosidade": "Celeiro da Europa, grande produtor de grãos"
+    },
+    "POLÔNIA": {
+        "capital": "Varsóvia",
+        "presidente": "Andrzej Duda",
+        "lingua": "Polonês",
+        "curiosidade": "Lar do campo de concentração de Auschwitz"
+    },
+    "JAPÃO": {
+        "capital": "Tóquio",
+        "presidente": "Fumio Kishida",
+        "lingua": "Japonês",
+        "curiosidade": "País com maior expectativa de vida do mundo"
+    },
+    "CHINA": {
+        "capital": "Pequim",
+        "presidente": "Xi Jinping",
+        "lingua": "Mandarim",
+        "curiosidade": "País mais populoso do mundo"
+    },
+    "ÍNDIA": {
+        "capital": "Nova Délhi",
+        "presidente": "Droupadi Murmu",
+        "lingua": "Hindi e Inglês",
+        "curiosidade": "Segundo país mais populoso do mundo"
+    },
+    "AUSTRÁLIA": {
+        "capital": "Camberra",
+        "presidente": "Anthony Albanese",
+        "lingua": "Inglês",
+        "curiosidade": "Maior ilha do mundo e menor continente"
+    },
+    "EGITO": {
+        "capital": "Cairo",
+        "presidente": "Abdel Fattah el-Sisi",
+        "lingua": "Árabe",
+        "curiosidade": "Lar das Pirâmides de Gizé"
+    },
+    "ÁFRICA DO SUL": {
+        "capital": "Pretória",
+        "presidente": "Cyril Ramaphosa",
+        "lingua": "11 línguas oficiais",
+        "curiosidade": "Único país com três capitais"
+    },
+    "NIGÉRIA": {
+        "capital": "Abuja",
+        "presidente": "Bola Tinubu",
+        "lingua": "Inglês",
+        "curiosidade": "País mais populoso da África"
+    },
+    "ARÁBIA SAUDITA": {
+        "capital": "Riade",
+        "presidente": "Salman bin Abdulaziz",
+        "lingua": "Árabe",
+        "curiosidade": "Lar de Meca e Medina, cidades sagradas do Islã"
+    },
+    "TURQUIA": {
+        "capital": "Ancara",
+        "presidente": "Recep Tayyip Erdoğan",
+        "lingua": "Turco",
+        "curiosidade": "País transcontinental entre Europa e Ásia"
+    },
+    "COREIA DO SUL": {
+        "capital": "Seul",
+        "presidente": "Yoon Suk Yeol",
+        "lingua": "Coreano",
+        "curiosidade": "Líder mundial em tecnologia e K-pop"
+    },
+    "INDONÉSIA": {
+        "capital": "Jacarta",
+        "presidente": "Joko Widodo",
+        "lingua": "Indonésio",
+        "curiosidade": "Maior arquipélago do mundo"
+    },
+    "PANAMÁ": {
+        "capital": "Cidade do Panamá",
+        "presidente": "Laurentino Cortizo",
+        "lingua": "Espanhol",
+        "curiosidade": "Lar do Canal do Panamá"
+    }
+}

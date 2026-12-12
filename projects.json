@@ -1,0 +1,32 @@
+{
+  "projects": [
+    {
+      "id": "v8",
+      "icon": "⚙️",
+      "name": "Motor V8",
+      "date": "Hoje, 21:32",
+      "query": "v8 engine 3d"
+    },
+    {
+      "id": "car",
+      "icon": "🏎️",
+      "name": "Carro Esportivo",
+      "date": "Hoje, 18:07",
+      "query": "sports car 3d model"
+    },
+    {
+      "id": "base",
+      "icon": "🎖️",
+      "name": "Base Militar",
+      "date": "Ontem, 14:23",
+      "query": "military base 3d"
+    },
+    {
+      "id": "casa",
+      "icon": "🏠",
+      "name": "Casa Moderna",
+      "date": "22/06/2026",
+      "query": "modern house 3d architecture"
+    }
+  ]
+}
